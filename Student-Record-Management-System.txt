@@ -1,0 +1,20 @@
+Student-Record-Management-System/
+│
+├── src/
+│   ├── model/
+│   │   └── Student.java
+│   │
+│   ├── service/
+│   │   └── StudentService.java
+│   │
+│   ├── ui/
+│   │   └── MainUI.java
+│   │
+│   └── Main.java
+│
+├── data/
+│   └── students.txt
+│
+├── screenshots/
+├── README.md
+└── .gitignore
